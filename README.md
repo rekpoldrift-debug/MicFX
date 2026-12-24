@@ -8,3 +8,4 @@
 
 
 работает всегда в фоне,можно закрывать программу все будет работать
+<img width="1280" height="1024" alt="image" src="https://github.com/user-attachments/assets/bb1558e5-953b-4d26-9939-527704d3efd9" />
