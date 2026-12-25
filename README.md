@@ -8,5 +8,6 @@
 
 
 работает всегда в фоне,можно закрывать программу все будет работать
-<img width="641" height="620" alt="image" src="https://github.com/user-attachments/assets/c6040aa6-812f-450d-99f4-cbd32766b98f" />
+<img width="640" height="618" alt="image" src="https://github.com/user-attachments/assets/b66fc536-e4c7-4e7c-a549-630054ccc58e" />
 
+тут всегда будет скрин последней версии
